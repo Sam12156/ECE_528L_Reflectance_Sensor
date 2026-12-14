@@ -37,12 +37,12 @@ void Print_Binary(uint8_t value_to_convert)
 
         printf("Binary: ");
 
-        // Print each bit starting from the MSB down to the LSB 
+       
         for (int i = 7; i >= 0; i--)
         {
                 printf("%d", (value_to_convert >> i) & 1);
 
-                // Add an underscore separator after the 4th bit
+
                 if (i == 4)
                 {
                         printf("_");
